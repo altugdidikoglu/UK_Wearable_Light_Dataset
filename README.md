@@ -47,10 +47,7 @@ exposure and aspects of cognitive function in everyday life” (DOI:
 
 The dataset presented here is a combined and harmonised compilation of
 personal light exposure, sleep, and subjective sleepiness data from
-multiple phases of research conducted in Manchester, UK. Light exposure
-records of less than two days in duration were excluded from the
-dataset. Sleep and sleepiness data are included only when corresponding
-light exposure data are available.
+multiple phases of research conducted in Manchester, UK.
 
 ### Citation
 
