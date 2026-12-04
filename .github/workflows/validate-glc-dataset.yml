@@ -1,0 +1,19 @@
+name: Validate GLC Dataset
+
+on:
+  push:
+    branches: [main, glc-package]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  packages: read
+  id-token: write
+  attestations: write
+
+jobs:
+  validate:
+    uses: GlobalLightCommons/glc-framework/.github/workflows/validate.yml@validator-v0.7.1
+    with:
+      datapackage: datapackage.json
