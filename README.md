@@ -1,83 +1,30 @@
+# Didikoglu et al. — Manchester, UK Wearable Light Dataset
 
-<!-- README.md is generated from README.Rmd. Please edit that file -->
+Wearable light exposure, sleep diaries, subjective sleepiness, screening and questionnaire data collected in Manchester, UK. The release includes all 119 participants across both phases, including three light recordings whose first and last timestamps are less than 48 hours apart.
 
-<img src="images/logo_UoM.png" width="200"/>
+## Related study publications
 
-### The dataset provided here is a combined and harmonised collection of personal light exposure, sleep, and subjective sleepiness data from Manchester, UK, spanning multiple phases of the study.
+- Phase 1. Didikoglu et al. (2023), “Associations between light exposure and sleep timing and sleepiness while awake in a sample of UK adults in everyday life,” *PNAS*. [Article](https://doi.org/10.1073/pnas.2301608120)
+- Phase 2. Didikoglu et al. (2026), “Relationships between light exposure and aspects of cognitive function in everyday life,” *Communications Psychology*. [Article](https://doi.org/10.1038/s44271-025-00373-9)
 
-**Version v2.0.0**
+## Light recordings
 
-<figure>
-<img src="figures/Figure_1.png"
-alt="(A) frequency of age, sex, and workdays, (B) location of data collection, (C) double plot of median, interquartile range (50%), 75%, and 95% ribbons of light exposure across all participants, shaded areas indicate nighttime from civil dusk to civil dawn, (D) histogram of sleep duration, (E) histogram of sleepiness scores, (F) histogram of PSQI scores, and (G) histogram of MCTQ MSFsc." />
-<figcaption aria-hidden="true">(A) frequency of age, sex, and workdays,
-(B) location of data collection, (C) double plot of median,
-interquartile range (50%), 75%, and 95% ribbons of light exposure across
-all participants, shaded areas indicate nighttime from civil dusk to
-civil dawn, (D) histogram of sleep duration, (E) histogram of sleepiness
-scores, (F) histogram of PSQI scores, and (G) histogram of MCTQ
-MSFsc.</figcaption>
-</figure>
+Light recordings are split by participant and Device_id. Each `light_<Device_id>.csv` contains records from that device only. A participant who used more than one device has a file for each device. The `Device_id` column and the GLC device reference identify the same logger.
 
-### About this repository
+The five α-opic equivalent daylight illuminance quantities and photopic illuminance were calculated offline from SpectraWear sensor counts. A lower limit of 0.1 lx was applied to the estimates. The `NIR` column contains raw sensor counts in arbitrary units. The device datasheet lists the ten physical AS7341 light channels. [SpectraWear technical paper](https://doi.org/10.1109/JIOT.2024.3355330)
 
-This dataset comprises personal light exposure data collected in
-Manchester, UK, by the [University of
-Manchester](https://www.manchester.ac.uk/) using the
-[Spectrawear](https://ieeexplore.ieee.org/document/10401974) wrist-worn
-light sensor device, which measures melanopic lux exposure. The
-protocols require participants to wear the light logger during daytime
-and remove it during sleep, placing it on the bedside table in the same
-room near eye level.
+## Package contents
 
-The first phase of data collection was conducted using a real-world data
-collection protocol, as described in Didikoglu et al. (2023),
-“Associations between light exposure and sleep timing and sleepiness
-while awake in a sample of UK adults in everyday life” (DOI:
-[10.1073/pnas.2301608120](https://www.pnas.org/doi/10.1073/pnas.2301608120)).
+- `datapackage.json` describes the package and supplementary table schemas.
+- `data/` contains the metadata, questionnaire tables and recordings.
+- `schemas/3.2.0/` contains the GLC schemas referenced by the package.
 
-The second phase of data collection followed an enhanced protocol
-published on Protocols.io (DOI:
-[10.17504/protocols.io.n92ldrjjxg5b](https://dx.doi.org/10.17504/protocols.io.n92ldrjjxg5b/v1)).
-In this protocol, the same data as in Phase 1 were collected, along with
-additional cognitive and light sensitivity measures. The corresponding
-publication is Didikoglu et al. (2026), “Relationships between light
-exposure and aspects of cognitive function in everyday life” (DOI:
-[10.1038/s44271-025-00373-9](https://doi.org/10.1038/s44271-025-00373-9)).
+The recordings and tables come from the two-phase Manchester dataset at the linked source revision. [UK Wearable Light Dataset](https://github.com/altugdidikoglu/UK_Wearable_Light_Dataset/tree/46e0989fb063eb6444232a40d748cd681681970e)
 
-The dataset presented here is a combined and harmonised compilation of
-personal light exposure, sleep, and subjective sleepiness data from
-multiple phases of research conducted in Manchester, UK.
+## Run GLC validation
 
-### Citation
+This package uses inclusive participant age ranges, including `66-inf` for ages 66 and older. Use the GLC 0.7.1 validation workflow to check these ranges.
 
-APA reference:
-
-> Didikoglu, A. (2026). Personal light exposure, sleep, and subjective
-> sleepiness data from Manchester, UK (Version 2.0.0) \[Data set\]. URL:
-> <https://github.com/altugdidikoglu/UK_Wearable_Light_Dataset>.
-
-## Summary of the dataset
-
-|  |  |
-|----|----|
-| Period of data collection (total) | February 2022 – August 2023 |
-| Location | Manchester, UK |
-| Number of participants included in this repository | N = 119 |
-| Duration of experiment for each participant | 7 days (starting from any weekday) |
-
-### Included files
-
-- `LICENSE`: Licensing terms. This dataset is published with a
-  permissive CC0-1.0 license
-
-All data are anonymous.
-
-Each data file includes information from all participants.
-
-| File name | Content |
-|----|----|
-| **light/SW\_\[Participant_id\].csv** | **MEDI**: Melanopic Equivalent Daylight Illuminance (lux), recorded every 30 seconds. **Datetime**: Measurement timestamps are in local time (“Europe/London” timezone). |
-| **sleep.csv** | **Date** & **wake_datetime** & **bedtime_datetime**: Survey completion timestamps are recorded in local time (“Europe/London” timezone). Wake and sleep times are also reported in local time. **Sleep duration**: Subjectively reported total sleep duration (in hours). **Sleep onset latency**: Time taken to fall asleep (in minutes). **Sleep quality**: Self-reported using a 5-point Likert scale ranging from *very bad* to *very good*. Self-reported yes/no responses for **workday_yesterday** and **nap_yesterday**. |
-| **kss.csv** | **KSS**: Karolinska Sleepiness Scale, ranging from 1 to 10 (where 10 indicates the highest level of sleepiness). **Date** & **Time**: Survey completion timestamps are recorded in local time (“Europe/London” timezone). |
-| **screening.csv** & **MCTQ.csv** & **PSQI.csv** | Demographic information for the sample includes age, sex. Additionally, sleep midpoint time (MSFsc) was measured using the Munich Chronotype Questionnaire, and sleep quality was measured using the Pittsburgh Sleep Quality Index. |
+1. Place the extracted package contents at the root of the dataset repository, with `datapackage.json` at the root.
+2. Save the [0.7.1 workflow template](https://github.com/GlobalLightCommons/glc-framework/blob/validator-v0.7.1/validator/templates/github-actions/validate-glc-dataset.yml) as `.github/workflows/validate-glc-dataset.yml` in that repository.
+3. In GitHub Actions, open **Validate GLC Dataset** and select **Run workflow**. Download the `validation-report` artifact from the completed run.

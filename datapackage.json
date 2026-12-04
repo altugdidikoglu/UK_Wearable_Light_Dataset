@@ -1,0 +1,270 @@
+{
+  "profile": "schemas/3.2.0/glc-dp-profile.json",
+  "schema_version": "3.2.0",
+  "name": "didikoglu-et-al-manchester-uk-wearable-light-dataset",
+  "title": "Didikoglu et al. — Manchester, UK Wearable Light Dataset",
+  "description": "Wearable light exposure, sleep diaries, subjective sleepiness, and screening and questionnaire data from 119 participants across two study phases in Manchester, UK.",
+  "resources": [
+    {
+      "name": "study",
+      "path": "data/study.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/3.2.0/study.schema.json"
+    },
+    {
+      "name": "participants",
+      "path": "data/participants.csv",
+      "profile": "tabular-data-resource",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": "schemas/3.2.0/participants.schema.json"
+    },
+    {
+      "name": "participant_characteristics",
+      "path": "data/participant_characteristics.csv",
+      "profile": "tabular-data-resource",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": "schemas/3.2.0/participant_characteristics.schema.json"
+    },
+    {
+      "name": "datasets",
+      "path": "data/datasets.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/3.2.0/dataset.schema.json"
+    },
+    {
+      "name": "devices",
+      "path": "data/devices.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/3.2.0/device.schema.json"
+    },
+    {
+      "name": "device_datasheets",
+      "path": "data/device_datasheets.json",
+      "profile": "json-entity-resource.json",
+      "mediatype": "application/json",
+      "jsonSchema": "schemas/3.2.0/device_datasheet.schema.json"
+    },
+    {
+      "name": "mctq_source",
+      "path": "data/mctq.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Participant_id",
+            "title": "Participant ID",
+            "type": "string",
+            "x-glc-variable-term": "participant_id",
+            "description": "Pseudonymous participant identifier."
+          },
+          {
+            "name": "SJ",
+            "title": "Social jetlag",
+            "type": "number",
+            "x-glc-variable-term": "social_jetlag",
+            "description": "Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW).",
+            "unit": "h"
+          },
+          {
+            "name": "MSFsc",
+            "title": "Corrected midsleep on free days",
+            "type": "number",
+            "x-glc-variable-term": "midsleep_time",
+            "description": "Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed.",
+            "unit": "h"
+          },
+          {
+            "name": "MSF",
+            "title": "Midsleep on free days",
+            "type": "number",
+            "x-glc-variable-term": "midsleep_time",
+            "description": "Midsleep on free days, expressed as decimal hours after local midnight.",
+            "unit": "h"
+          },
+          {
+            "name": "MSW",
+            "title": "Midsleep on workdays",
+            "type": "number",
+            "x-glc-variable-term": "midsleep_time",
+            "description": "Midsleep on workdays, expressed as decimal hours after local midnight.",
+            "unit": "h"
+          },
+          {
+            "name": "SDF",
+            "title": "Sleep duration on free days",
+            "type": "number",
+            "x-glc-variable-term": "sleep_duration",
+            "description": "Sleep duration on free days, in hours.",
+            "unit": "h"
+          },
+          {
+            "name": "SDW",
+            "title": "Sleep duration on workdays",
+            "type": "number",
+            "x-glc-variable-term": "sleep_duration",
+            "description": "Sleep duration on workdays, in hours.",
+            "unit": "h"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "description": "Munich Chronotype Questionnaire measures."
+    },
+    {
+      "name": "psqi_source",
+      "path": "data/psqi.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Participant_id",
+            "title": "Participant ID",
+            "type": "string",
+            "x-glc-variable-term": "participant_id",
+            "description": "Pseudonymous participant identifier."
+          },
+          {
+            "name": "psqi1",
+            "title": "Subjective sleep quality",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi2",
+            "title": "Sleep latency",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 2 score for sleep latency.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi3",
+            "title": "Sleep duration",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 3 score for sleep duration.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi4",
+            "title": "Habitual sleep efficiency",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi5",
+            "title": "Sleep disturbances",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi6",
+            "title": "Sleep medication use",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 6 score for sleep medication use.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi7",
+            "title": "Daytime dysfunction",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_component",
+            "description": "Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.",
+            "unit": "1"
+          },
+          {
+            "name": "psqi_total",
+            "title": "PSQI total score",
+            "type": "integer",
+            "x-glc-variable-term": "psqi_total",
+            "description": "Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores.",
+            "unit": "1"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "description": "Pittsburgh Sleep Quality Index scores."
+    },
+    {
+      "name": "screening_source",
+      "path": "data/screening.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Participant_id",
+            "title": "Participant ID",
+            "type": "string",
+            "x-glc-variable-term": "participant_id",
+            "description": "Pseudonymous participant identifier."
+          },
+          {
+            "name": "age",
+            "title": "Age group",
+            "type": "string",
+            "x-glc-variable-term": "age",
+            "description": "Age band at screening."
+          },
+          {
+            "name": "sex",
+            "title": "Sex",
+            "type": "string",
+            "x-glc-variable-term": "sex",
+            "description": "Sex as recorded at screening."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "description": "Participant screening data."
+    }
+  ]
+}

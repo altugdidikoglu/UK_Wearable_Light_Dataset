@@ -1,0 +1,42 @@
+{
+  "$schema": "https://frictionlessdata.io/schemas/table-schema.json",
+  "$id": "https://raw.githubusercontent.com/GlobalLightCommons/glc-framework/main/validator/schemas/3.2.0/participants.schema.json",
+  "version": "3.2.0",
+  "fields": [
+    {
+      "name": "participant_internal_id",
+      "type": "string",
+      "constraints": {
+        "required": true
+      },
+      "description": "Unique ID for participant",
+      "example": "EXAMPLE_P001"
+    },
+    {
+      "name": "participant_age",
+      "type": "string",
+      "constraints": {
+        "required": true,
+        "pattern": "^[0-9]+(?:\\s*-\\s*(?:[0-9]+|inf))?$"
+      },
+      "description": "Age at first participation in years: an integer age (35), an inclusive integer range (26-30 includes both 26 and 30), or a one-sided inclusive range (65-inf means age 65 or older). Finite ages and range endpoints must be between 0 and 120, and the lower endpoint must not exceed the upper endpoint. Use lowercase inf only as the upper endpoint. Do not replace age bands with midpoint estimates.",
+      "example": "26-30",
+      "x-glc-validation": [
+        "Finite ages/endpoints are integers between 0 and 120; range lower <= upper; inf is permitted only as the upper endpoint."
+      ]
+    },
+    {
+      "name": "participant_sex",
+      "type": "string",
+      "description": "Sex of participant, if recorded",
+      "example": "female"
+    },
+    {
+      "name": "participant_gender",
+      "type": "string",
+      "description": "Gender of participant, if required",
+      "example": "woman"
+    }
+  ],
+  "primaryKey": "participant_internal_id"
+}

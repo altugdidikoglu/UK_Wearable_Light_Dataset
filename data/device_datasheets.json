@@ -1,0 +1,68 @@
+[
+  {
+    "schema_version": "3.2.0",
+    "datasheet_id": "spectrawear-github-v2",
+    "datasheet_manufacturer": "University of Manchester",
+    "datasheet_model": "SpectraWear",
+    "datasheet_type": "Wearable multisensor light logger",
+    "datasheet_sensor_modality": [
+      "light",
+      "temperature",
+      "accelerometer"
+    ],
+    "datasheet_calibration_notes": "All 13 SpectraWear units were calibrated individually on 1 February 2022.",
+    "datasheet_channel": [
+      {
+        "datasheet_channel_nr": 1,
+        "datasheet_channel_name": "F1",
+        "datasheet_channel_description": "Physical AS7341 channel at 415 nm."
+      },
+      {
+        "datasheet_channel_nr": 2,
+        "datasheet_channel_name": "F2",
+        "datasheet_channel_description": "Physical AS7341 channel at 445 nm."
+      },
+      {
+        "datasheet_channel_nr": 3,
+        "datasheet_channel_name": "F3",
+        "datasheet_channel_description": "Physical AS7341 channel at 480 nm."
+      },
+      {
+        "datasheet_channel_nr": 4,
+        "datasheet_channel_name": "F4",
+        "datasheet_channel_description": "Physical AS7341 channel at 515 nm."
+      },
+      {
+        "datasheet_channel_nr": 5,
+        "datasheet_channel_name": "F5",
+        "datasheet_channel_description": "Physical AS7341 channel at 555 nm."
+      },
+      {
+        "datasheet_channel_nr": 6,
+        "datasheet_channel_name": "F6",
+        "datasheet_channel_description": "Physical AS7341 channel at 590 nm."
+      },
+      {
+        "datasheet_channel_nr": 7,
+        "datasheet_channel_name": "F7",
+        "datasheet_channel_description": "Physical AS7341 channel at 630 nm."
+      },
+      {
+        "datasheet_channel_nr": 8,
+        "datasheet_channel_name": "F8",
+        "datasheet_channel_description": "Physical AS7341 channel at 680 nm."
+      },
+      {
+        "datasheet_channel_nr": 9,
+        "datasheet_channel_name": "NIR",
+        "datasheet_channel_description": "Physical AS7341 channel at 910 nm."
+      },
+      {
+        "datasheet_channel_nr": 10,
+        "datasheet_channel_name": "Clear",
+        "datasheet_channel_description": "Physical AS7341 broadband channel."
+      }
+    ],
+    "datasheet_calibration_range": "Calibration stimulus photon flux density: 10^10.5 to 10^16.5 photons/cm²/s."
+  }
+]

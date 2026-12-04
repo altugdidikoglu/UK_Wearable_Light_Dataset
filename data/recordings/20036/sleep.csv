@@ -1,0 +1,3 @@
+Participant_id,Date,workday_yesterday,outdoors_yesterday,nap_yesterday,sleep_quality,sleep_duration,sleep_onset_latency,wake_datetime,bedtime_datetime,source_row_number
+20036,2023-06-26,no,1 - 2 hours,no,3,7,30,2023-06-26 08:00:00,2023-06-26 00:00:00,778
+20036,2023-06-27,yes,1 - 2 hours,no,2,4,10,2023-06-27 05:00:00,2023-06-27 01:00:00,779

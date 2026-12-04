@@ -1,0 +1,119 @@
+[
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw1",
+    "device_serial_number": "sw1",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw10",
+    "device_serial_number": "sw10",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw11",
+    "device_serial_number": "sw11",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw12",
+    "device_serial_number": "sw12",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw13",
+    "device_serial_number": "sw13",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw2",
+    "device_serial_number": "sw2",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw3",
+    "device_serial_number": "sw3",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw4",
+    "device_serial_number": "sw4",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw5",
+    "device_serial_number": "sw5",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw6",
+    "device_serial_number": "sw6",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw7",
+    "device_serial_number": "sw7",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw8",
+    "device_serial_number": "sw8",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  },
+  {
+    "schema_version": "3.2.0",
+    "device_internal_id": "sw9",
+    "device_serial_number": "sw9",
+    "device_manufacturer": "University of Manchester",
+    "device_model": "SpectraWear",
+    "device_datasheet_id": "spectrawear-github-v2",
+    "device_calibration_date": "2022-02-01"
+  }
+]

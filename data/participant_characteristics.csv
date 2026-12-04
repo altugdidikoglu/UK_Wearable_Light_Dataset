@@ -1,0 +1,1667 @@
+participant_internal_id,participant_characteristic_name,participant_characteristic_value,participant_characteristic_unit,participant_characteristic_description
+10001,SJ,1.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10001,MSFsc,6.30357142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10001,MSF,6.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10001,MSW,4.375,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10001,SDF,7.75,h,"Sleep duration on free days, in hours."
+10001,SDW,8.25,h,"Sleep duration on workdays, in hours."
+10002,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10002,MSFsc,4.75,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10002,MSF,4.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10002,MSW,4.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10002,SDF,6.5,h,"Sleep duration on free days, in hours."
+10002,SDW,6.5,h,"Sleep duration on workdays, in hours."
+10003,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10003,MSFsc,3.16666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10003,MSF,3.16666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10003,MSW,3.16666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10003,SDF,7.16666666666667,h,"Sleep duration on free days, in hours."
+10003,SDW,7.16666666666667,h,"Sleep duration on workdays, in hours."
+10005,SJ,0.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10005,MSFsc,4.48214285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10005,MSF,5.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10005,MSW,4.375,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10005,SDF,9.75,h,"Sleep duration on free days, in hours."
+10005,SDW,8.25,h,"Sleep duration on workdays, in hours."
+10007,SJ,1.66666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10007,MSFsc,5.66071428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10007,MSF,5.54166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10007,MSW,3.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10007,SDF,7.91666666666667,h,"Sleep duration on free days, in hours."
+10007,SDW,8.25,h,"Sleep duration on workdays, in hours."
+10008,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10008,MSFsc,3.06547619047619,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10008,MSF,3.54166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10008,MSW,3.04166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10008,SDF,8.91666666666667,h,"Sleep duration on free days, in hours."
+10008,SDW,7.58333333333333,h,"Sleep duration on workdays, in hours."
+10009,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10009,MSFsc,4.5,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10009,MSF,4.5,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10009,MSW,4.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10009,SDF,9,h,"Sleep duration on free days, in hours."
+10009,SDW,9,h,"Sleep duration on workdays, in hours."
+10010,SJ,0.875000000000001,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10010,MSFsc,4.03571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10010,MSF,4.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10010,MSW,3.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10010,SDF,7.75,h,"Sleep duration on free days, in hours."
+10010,SDW,7.5,h,"Sleep duration on workdays, in hours."
+10011,SJ,0.891666666666666,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10011,MSFsc,5.42857142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10011,MSF,6.04166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10011,MSW,5.15,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10011,SDF,8.91666666666667,h,"Sleep duration on free days, in hours."
+10011,SDW,7.2,h,"Sleep duration on workdays, in hours."
+10012,SJ,0.375,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10012,MSFsc,5.75,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10012,MSF,6.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10012,MSW,6,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10012,SDF,10.25,h,"Sleep duration on free days, in hours."
+10012,SDW,9,h,"Sleep duration on workdays, in hours."
+10013,SJ,1.33333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10013,MSFsc,6.66666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10013,MSF,6.83333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10013,MSW,5.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10013,SDF,9.33333333333333,h,"Sleep duration on free days, in hours."
+10013,SDW,9,h,"Sleep duration on workdays, in hours."
+10014,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10014,MSFsc,4.60714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10014,MSF,4.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10014,MSW,3.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10014,SDF,6.5,h,"Sleep duration on free days, in hours."
+10014,SDW,7.5,h,"Sleep duration on workdays, in hours."
+10015,SJ,0.958333333333334,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10015,MSFsc,3.07142857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10015,MSF,3.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10015,MSW,2.41666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10015,SDF,10.4166666666667,h,"Sleep duration on free days, in hours."
+10015,SDW,9,h,"Sleep duration on workdays, in hours."
+10016,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10016,MSFsc,3.4047619047619,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10016,MSF,3.83333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10016,MSW,3.33333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10016,SDF,8.33333333333333,h,"Sleep duration on free days, in hours."
+10016,SDW,7.33333333333333,h,"Sleep duration on workdays, in hours."
+10017,SJ,1.58333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10017,MSFsc,5.15476190476191,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10017,MSF,5.08333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10017,MSW,3.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10017,SDF,8.83333333333333,h,"Sleep duration on free days, in hours."
+10017,SDW,9,h,"Sleep duration on workdays, in hours."
+10018,SJ,-0.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10018,MSFsc,3.80357142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10018,MSF,3.875,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10018,MSW,4,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10018,SDF,9.25,h,"Sleep duration on free days, in hours."
+10018,SDW,9,h,"Sleep duration on workdays, in hours."
+10019,SJ,0.25,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10019,MSFsc,4.26190476190476,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10019,MSF,4.08333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10019,MSW,3.83333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10019,SDF,7.83333333333333,h,"Sleep duration on free days, in hours."
+10019,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+10020,SJ,0.625,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10020,MSFsc,2.10714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10020,MSF,2.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10020,MSW,1.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10020,SDF,8.25,h,"Sleep duration on free days, in hours."
+10020,SDW,7.5,h,"Sleep duration on workdays, in hours."
+10021,SJ,0.833333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10021,MSFsc,3.60119047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10021,MSF,3.79166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10021,MSW,2.95833333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10021,SDF,8.41666666666667,h,"Sleep duration on free days, in hours."
+10021,SDW,7.75,h,"Sleep duration on workdays, in hours."
+10022,SJ,1.08333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10022,MSFsc,2.97619047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10022,MSF,2.91666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10022,MSW,1.83333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10022,SDF,8.16666666666667,h,"Sleep duration on free days, in hours."
+10022,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+10023,SJ,3.54166666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10023,MSFsc,8.07142857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10023,MSF,8.04166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10023,MSW,4.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10023,SDF,7.91666666666667,h,"Sleep duration on free days, in hours."
+10023,SDW,8,h,"Sleep duration on workdays, in hours."
+10024,SJ,1.29166666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10024,MSFsc,5.19642857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10024,MSF,5.16666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10024,MSW,3.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10024,SDF,7.66666666666667,h,"Sleep duration on free days, in hours."
+10024,SDW,7.75,h,"Sleep duration on workdays, in hours."
+10025,SJ,1.00833333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10025,MSFsc,4.53095238095238,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10025,MSF,4.525,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10025,MSW,3.51666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10025,SDF,8.95,h,"Sleep duration on free days, in hours."
+10025,SDW,8.96666666666667,h,"Sleep duration on workdays, in hours."
+10026,SJ,0.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10026,MSFsc,5.05357142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10026,MSF,5.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10026,MSW,4.625,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10026,SDF,9.25,h,"Sleep duration on free days, in hours."
+10026,SDW,7.75,h,"Sleep duration on workdays, in hours."
+10027,SJ,1,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10027,MSFsc,7,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10027,MSF,7,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10027,MSW,6,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10027,SDF,8,h,"Sleep duration on free days, in hours."
+10027,SDW,8,h,"Sleep duration on workdays, in hours."
+10028,SJ,2.08333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10028,MSFsc,5.52380952380952,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10028,MSF,5.58333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10028,MSW,3.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10028,SDF,6.83333333333333,h,"Sleep duration on free days, in hours."
+10028,SDW,6.66666666666667,h,"Sleep duration on workdays, in hours."
+10029,SJ,1.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10029,MSFsc,4.70238095238095,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10029,MSF,4.79166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10029,MSW,3.66666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10029,SDF,8.91666666666667,h,"Sleep duration on free days, in hours."
+10029,SDW,8.66666666666667,h,"Sleep duration on workdays, in hours."
+10030,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10030,MSFsc,3.54166666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10030,MSF,3.54166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10030,MSW,3.04166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10030,SDF,8.91666666666667,h,"Sleep duration on free days, in hours."
+10030,SDW,8.91666666666667,h,"Sleep duration on workdays, in hours."
+10031,SJ,0.666666666666666,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10031,MSFsc,4.82142857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10031,MSF,4.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10031,MSW,4.08333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10031,SDF,8.5,h,"Sleep duration on free days, in hours."
+10031,SDW,8.83333333333333,h,"Sleep duration on workdays, in hours."
+10032,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10032,MSFsc,2.66666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10032,MSF,2.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10032,MSW,2.66666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10032,SDF,8.33333333333333,h,"Sleep duration on free days, in hours."
+10032,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+10033,SJ,0.666666666666666,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10033,MSFsc,6.47619047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10033,MSF,6.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10033,MSW,6,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10033,SDF,6.66666666666667,h,"Sleep duration on free days, in hours."
+10033,SDW,6,h,"Sleep duration on workdays, in hours."
+10034,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10034,MSFsc,5.08333333333333,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10034,MSF,5.08333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10034,MSW,5.08333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10034,SDF,8.833333333,h,"Sleep duration on free days, in hours."
+10034,SDW,8.83333333333333,h,"Sleep duration on workdays, in hours."
+10035,SJ,0.666666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10035,MSFsc,3.55357142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10035,MSF,3.79166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10035,MSW,3.125,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10035,SDF,8.41666666666667,h,"Sleep duration on free days, in hours."
+10035,SDW,7.75,h,"Sleep duration on workdays, in hours."
+10036,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10036,MSFsc,4.22619047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10036,MSF,4.58333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10036,MSW,4.08333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10036,SDF,7.83333333333333,h,"Sleep duration on free days, in hours."
+10036,SDW,6.83333333333333,h,"Sleep duration on workdays, in hours."
+10037,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10037,MSFsc,4.35119047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10037,MSF,4.70833333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10037,MSW,4.20833333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10037,SDF,8.58333333333333,h,"Sleep duration on free days, in hours."
+10037,SDW,7.58333333333333,h,"Sleep duration on workdays, in hours."
+10038,SJ,0.375,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10038,MSFsc,2.47619047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10038,MSF,2.20833333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10038,MSW,1.83333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10038,SDF,6.91666666666667,h,"Sleep duration on free days, in hours."
+10038,SDW,7.66666666666667,h,"Sleep duration on workdays, in hours."
+10039,SJ,2,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10039,MSFsc,6.57142857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10039,MSF,7,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10039,MSW,5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10039,SDF,8,h,"Sleep duration on free days, in hours."
+10039,SDW,7,h,"Sleep duration on workdays, in hours."
+10040,SJ,0.25,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10040,MSFsc,2.94047619047619,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10040,MSF,2.83333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10040,MSW,2.58333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10040,SDF,7.33333333333333,h,"Sleep duration on free days, in hours."
+10040,SDW,7.83333333333333,h,"Sleep duration on workdays, in hours."
+10041,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10041,MSFsc,5.625,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10041,MSF,5.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10041,MSW,5.625,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10041,SDF,6.75,h,"Sleep duration on free days, in hours."
+10041,SDW,6.75,h,"Sleep duration on workdays, in hours."
+10042,SJ,0.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10042,MSFsc,4.28571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10042,MSF,4.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10042,MSW,3.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10042,SDF,8.25,h,"Sleep duration on free days, in hours."
+10042,SDW,8,h,"Sleep duration on workdays, in hours."
+10043,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10043,MSFsc,3.08333333333333,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10043,MSF,3.08333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10043,MSW,2.58333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10043,SDF,7.83333333333333,h,"Sleep duration on free days, in hours."
+10043,SDW,7.83333333333333,h,"Sleep duration on workdays, in hours."
+10044,SJ,1.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10044,MSFsc,6.60714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10044,MSF,7.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10044,MSW,5.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10044,SDF,9.5,h,"Sleep duration on free days, in hours."
+10044,SDW,8,h,"Sleep duration on workdays, in hours."
+10045,SJ,1.70833333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10045,MSFsc,6.31547619047619,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10045,MSF,6.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10045,MSW,4.54166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10045,SDF,8,h,"Sleep duration on free days, in hours."
+10045,SDW,8.91666666666667,h,"Sleep duration on workdays, in hours."
+10046,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10046,MSFsc,4.75,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10046,MSF,4.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10046,MSW,4.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10046,SDF,8.5,h,"Sleep duration on free days, in hours."
+10046,SDW,8.5,h,"Sleep duration on workdays, in hours."
+10047,SJ,1,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10047,MSFsc,5.54166666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10047,MSF,5.54166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10047,MSW,4.54166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10047,SDF,8.25,h,"Sleep duration on free days, in hours."
+10047,SDW,8.25,h,"Sleep duration on workdays, in hours."
+10048,SJ,1.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10048,MSFsc,3.92857142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10048,MSF,4.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10048,MSW,3.125,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10048,SDF,8.5,h,"Sleep duration on free days, in hours."
+10048,SDW,7.75,h,"Sleep duration on workdays, in hours."
+10049,SJ,0.958333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10049,MSFsc,6.2202380952381,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10049,MSF,6.54166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10049,MSW,5.58333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10049,SDF,9.08333333333333,h,"Sleep duration on free days, in hours."
+10049,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+10050,SJ,2.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10050,MSFsc,8.25,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10050,MSF,7.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10050,MSW,4.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10050,SDF,5.75,h,"Sleep duration on free days, in hours."
+10050,SDW,7.5,h,"Sleep duration on workdays, in hours."
+10051,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10051,MSFsc,6.41666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10051,MSF,6.41666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10051,MSW,6.41666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10051,SDF,8.16666666666667,h,"Sleep duration on free days, in hours."
+10051,SDW,8.16666666666667,h,"Sleep duration on workdays, in hours."
+10052,SJ,-0.375,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10052,MSFsc,4.89880952380952,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10052,MSF,4.79166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10052,MSW,5.16666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10052,SDF,10.4166666666667,h,"Sleep duration on free days, in hours."
+10052,SDW,10.6666666666667,h,"Sleep duration on workdays, in hours."
+10053,SJ,1,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10053,MSFsc,3.76785714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10053,MSF,4.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10053,MSW,3.125,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10053,SDF,9.75,h,"Sleep duration on free days, in hours."
+10053,SDW,8.75,h,"Sleep duration on workdays, in hours."
+10054,SJ,1.41666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10054,MSFsc,4.38690476190476,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10054,MSF,4.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10054,MSW,3.20833333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10054,SDF,8.75,h,"Sleep duration on free days, in hours."
+10054,SDW,8.08333333333333,h,"Sleep duration on workdays, in hours."
+10055,SJ,1.45833333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10055,MSFsc,3.82142857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10055,MSF,4.20833333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10055,MSW,2.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10055,SDF,8.58333333333333,h,"Sleep duration on free days, in hours."
+10055,SDW,7.5,h,"Sleep duration on workdays, in hours."
+10056,SJ,2,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10056,MSFsc,3.16071428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10056,MSF,3.875,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10056,MSW,1.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10056,SDF,9.25,h,"Sleep duration on free days, in hours."
+10056,SDW,7.25,h,"Sleep duration on workdays, in hours."
+10057,SJ,0.625,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10057,MSFsc,4.33928571428571,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10057,MSF,4.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10057,MSW,3.625,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10057,SDF,7.5,h,"Sleep duration on free days, in hours."
+10057,SDW,7.75,h,"Sleep duration on workdays, in hours."
+10058,SJ,1.66666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10058,MSFsc,5.70238095238095,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10058,MSF,5.58333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10058,MSW,3.91666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10058,SDF,8.83333333333333,h,"Sleep duration on free days, in hours."
+10058,SDW,9.16666666666667,h,"Sleep duration on workdays, in hours."
+10059,SJ,-0.25,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10059,MSFsc,1.69642857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10059,MSF,3.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10059,MSW,3.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10059,SDF,11.75,h,"Sleep duration on free days, in hours."
+10059,SDW,7.25,h,"Sleep duration on workdays, in hours."
+10060,SJ,1.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10060,MSFsc,7.72619047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10060,MSF,8.08333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10060,MSW,6.58333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10060,SDF,7.83333333333333,h,"Sleep duration on free days, in hours."
+10060,SDW,6.83333333333333,h,"Sleep duration on workdays, in hours."
+10061,SJ,2.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+10061,MSFsc,7.03571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+10061,MSF,8.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+10061,MSW,6.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+10061,SDF,9.25,h,"Sleep duration on free days, in hours."
+10061,SDW,5.5,h,"Sleep duration on workdays, in hours."
+20001,SJ,1.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20001,MSFsc,6.64880952380952,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20001,MSF,6.29166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20001,MSW,4.79166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20001,SDF,8.41666666666667,h,"Sleep duration on free days, in hours."
+20001,SDW,9.41666666666667,h,"Sleep duration on workdays, in hours."
+20002,SJ,1.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20002,MSFsc,7.03571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20002,MSF,7.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20002,MSW,5.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20002,SDF,7.75,h,"Sleep duration on free days, in hours."
+20002,SDW,7.5,h,"Sleep duration on workdays, in hours."
+20003,SJ,1.175,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20003,MSFsc,6.51785714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20003,MSF,6.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20003,MSW,5.575,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20003,SDF,6.5,h,"Sleep duration on free days, in hours."
+20003,SDW,5.85,h,"Sleep duration on workdays, in hours."
+20004,SJ,-0.8,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20004,MSFsc,3.13571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20004,MSF,4.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20004,MSW,5.05,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20004,SDF,8.5,h,"Sleep duration on free days, in hours."
+20004,SDW,5.9,h,"Sleep duration on workdays, in hours."
+20005,SJ,-0.0583333333333336,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20005,MSFsc,7.85357142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20005,MSF,7.875,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20005,MSW,7.93333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20005,SDF,7.25,h,"Sleep duration on free days, in hours."
+20005,SDW,7.2,h,"Sleep duration on workdays, in hours."
+20006,SJ,1.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20006,MSFsc,6.80357142857143,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20006,MSF,7.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20006,MSW,6.125,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20006,SDF,8.5,h,"Sleep duration on free days, in hours."
+20006,SDW,7.25,h,"Sleep duration on workdays, in hours."
+20007,SJ,0.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20007,MSFsc,6,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20007,MSF,6.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20007,MSW,5.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20007,SDF,6.75,h,"Sleep duration on free days, in hours."
+20007,SDW,6.5,h,"Sleep duration on workdays, in hours."
+20008,SJ,0.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20008,MSFsc,5,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20008,MSF,5,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20008,MSW,4.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20008,SDF,10,h,"Sleep duration on free days, in hours."
+20008,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20009,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20009,MSFsc,4,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20009,MSF,4,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20009,MSW,4,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20009,SDF,8,h,"Sleep duration on free days, in hours."
+20009,SDW,8,h,"Sleep duration on workdays, in hours."
+20010,SJ,1,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20010,MSFsc,5.97619047619048,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20010,MSF,6.33333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20010,MSW,5.33333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20010,SDF,8.33333333333333,h,"Sleep duration on free days, in hours."
+20010,SDW,7.33333333333333,h,"Sleep duration on workdays, in hours."
+20011,SJ,4,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20011,MSFsc,6.64285714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20011,MSF,7,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20011,MSW,3,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20011,SDF,8,h,"Sleep duration on free days, in hours."
+20011,SDW,7,h,"Sleep duration on workdays, in hours."
+20012,SJ,2.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20012,MSFsc,5.35714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20012,MSF,6,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20012,MSW,3.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20012,SDF,8,h,"Sleep duration on free days, in hours."
+20012,SDW,6.5,h,"Sleep duration on workdays, in hours."
+20013,SJ,1.41666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20013,MSFsc,4.96428571428572,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20013,MSF,4.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20013,MSW,3.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20013,SDF,7.66666666666667,h,"Sleep duration on free days, in hours."
+20013,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20014,SJ,1.61666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20014,MSFsc,6.17261904761905,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20014,MSF,6.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20014,MSW,5.00833333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20014,SDF,9.25,h,"Sleep duration on free days, in hours."
+20014,SDW,7.98333333333333,h,"Sleep duration on workdays, in hours."
+20015,SJ,1.25,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20015,MSFsc,5.39285714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20015,MSF,5.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20015,MSW,4.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20015,SDF,9.5,h,"Sleep duration on free days, in hours."
+20015,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20016,SJ,1.79166666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20016,MSFsc,5.98809523809524,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20016,MSF,6.16666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20016,MSW,4.375,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20016,SDF,7.66666666666667,h,"Sleep duration on free days, in hours."
+20016,SDW,7.25,h,"Sleep duration on workdays, in hours."
+20017,SJ,1.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20017,MSFsc,5.68452380952381,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20017,MSF,6.04166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20017,MSW,4.54166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20017,SDF,7.91666666666667,h,"Sleep duration on free days, in hours."
+20017,SDW,6.91666666666667,h,"Sleep duration on workdays, in hours."
+20018,SJ,0.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20018,MSFsc,6.75595238095238,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20018,MSF,6.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20018,MSW,5.79166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20018,SDF,5.66666666666667,h,"Sleep duration on free days, in hours."
+20018,SDW,5.91666666666667,h,"Sleep duration on workdays, in hours."
+20019,SJ,2,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20019,MSFsc,6.23214285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20019,MSF,5.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20019,MSW,3.375,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20019,SDF,9.25,h,"Sleep duration on free days, in hours."
+20019,SDW,11.25,h,"Sleep duration on workdays, in hours."
+20020,SJ,0.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20020,MSFsc,6.91071428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20020,MSF,6.875,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20020,MSW,6.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20020,SDF,6.25,h,"Sleep duration on free days, in hours."
+20020,SDW,6.5,h,"Sleep duration on workdays, in hours."
+20021,SJ,0.916666666666666,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20021,MSFsc,4.23214285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20021,MSF,4.29166666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20021,MSW,3.375,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20021,SDF,8.41666666666667,h,"Sleep duration on free days, in hours."
+20021,SDW,8.25,h,"Sleep duration on workdays, in hours."
+20022,SJ,1.91666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20022,MSFsc,5.83333333333333,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20022,MSF,6.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20022,MSW,4.33333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20022,SDF,9.5,h,"Sleep duration on free days, in hours."
+20022,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+20023,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20023,MSFsc,3.16666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20023,MSF,3.16666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20023,MSW,3.16666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20023,SDF,7.66666666666667,h,"Sleep duration on free days, in hours."
+20023,SDW,7.66666666666667,h,"Sleep duration on workdays, in hours."
+20024,SJ,1.125,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20024,MSFsc,5.125,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20024,MSF,5.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20024,MSW,4.125,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20024,SDF,8.5,h,"Sleep duration on free days, in hours."
+20024,SDW,8.25,h,"Sleep duration on workdays, in hours."
+20025,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20025,MSFsc,5.76785714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20025,MSF,6.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20025,MSW,5.625,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20025,SDF,7.75,h,"Sleep duration on free days, in hours."
+20025,SDW,6.75,h,"Sleep duration on workdays, in hours."
+20026,SJ,0,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20026,MSFsc,2.25,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20026,MSF,2.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20026,MSW,2.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20026,SDF,7.5,h,"Sleep duration on free days, in hours."
+20026,SDW,7.5,h,"Sleep duration on workdays, in hours."
+20027,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20027,MSFsc,4.875,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20027,MSF,4.375,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20027,MSW,3.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20027,SDF,6.25,h,"Sleep duration on free days, in hours."
+20027,SDW,7.25,h,"Sleep duration on workdays, in hours."
+20028,SJ,0.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20028,MSFsc,3.96428571428571,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20028,MSF,4.5,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20028,MSW,3.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20028,SDF,7,h,"Sleep duration on free days, in hours."
+20028,SDW,5.5,h,"Sleep duration on workdays, in hours."
+20029,SJ,3.16666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20029,MSFsc,6.54761904761905,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20029,MSF,6.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20029,MSW,3.5,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20029,SDF,8.66666666666667,h,"Sleep duration on free days, in hours."
+20029,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+20030,SJ,0.833333333333334,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20030,MSFsc,4.48809523809524,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20030,MSF,4.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20030,MSW,3.41666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20030,SDF,7.5,h,"Sleep duration on free days, in hours."
+20030,SDW,8.16666666666667,h,"Sleep duration on workdays, in hours."
+20031,SJ,2.66666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20031,MSFsc,4.98809523809524,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20031,MSF,5.58333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20031,MSW,2.91666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20031,SDF,8.83333333333333,h,"Sleep duration on free days, in hours."
+20031,SDW,7.16666666666667,h,"Sleep duration on workdays, in hours."
+20032,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20032,MSFsc,2.625,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20032,MSF,2.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20032,MSW,2.125,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20032,SDF,7.75,h,"Sleep duration on free days, in hours."
+20032,SDW,7.75,h,"Sleep duration on workdays, in hours."
+20033,SJ,2,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20033,MSFsc,5.75,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20033,MSF,5.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20033,MSW,3.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20033,SDF,8.5,h,"Sleep duration on free days, in hours."
+20033,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20034,SJ,2.58333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20034,MSFsc,5.86904761904762,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20034,MSF,6.16666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20034,MSW,3.58333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20034,SDF,9.66666666666667,h,"Sleep duration on free days, in hours."
+20034,SDW,8.83333333333333,h,"Sleep duration on workdays, in hours."
+20035,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20035,MSFsc,3.89285714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20035,MSF,4.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20035,MSW,3.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20035,SDF,9.5,h,"Sleep duration on free days, in hours."
+20035,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20036,SJ,1.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20036,MSFsc,4.28571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20036,MSF,5.625,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20036,MSW,3.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20036,SDF,10.25,h,"Sleep duration on free days, in hours."
+20036,SDW,6.5,h,"Sleep duration on workdays, in hours."
+20037,SJ,1.45833333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20037,MSFsc,5.20238095238095,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20037,MSF,4.875,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20037,MSW,3.41666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20037,SDF,7.25,h,"Sleep duration on free days, in hours."
+20037,SDW,8.16666666666667,h,"Sleep duration on workdays, in hours."
+20038,SJ,1,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20038,MSFsc,2.66666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20038,MSF,2.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20038,MSW,1.66666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20038,SDF,8.66666666666667,h,"Sleep duration on free days, in hours."
+20038,SDW,8.66666666666667,h,"Sleep duration on workdays, in hours."
+20039,SJ,4.59166666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20039,MSFsc,6.20714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20039,MSF,7,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20039,MSW,2.40833333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20039,SDF,12,h,"Sleep duration on free days, in hours."
+20039,SDW,10.15,h,"Sleep duration on workdays, in hours."
+20040,SJ,0.249999999999999,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20040,MSFsc,3.26190476190476,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20040,MSF,3.08333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20040,MSW,2.83333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20040,SDF,7.83333333333333,h,"Sleep duration on free days, in hours."
+20040,SDW,8.33333333333333,h,"Sleep duration on workdays, in hours."
+20041,SJ,1.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20041,MSFsc,5.69047619047619,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20041,MSF,6.33333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20041,MSW,4.58333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20041,SDF,9.33333333333333,h,"Sleep duration on free days, in hours."
+20041,SDW,7.83333333333333,h,"Sleep duration on workdays, in hours."
+20042,SJ,1,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20042,MSFsc,4.75,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20042,MSF,4.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20042,MSW,3.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20042,SDF,8.5,h,"Sleep duration on free days, in hours."
+20042,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20043,SJ,1.04166666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20043,MSFsc,4.25595238095238,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20043,MSF,4.58333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20043,MSW,3.54166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20043,SDF,8.83333333333333,h,"Sleep duration on free days, in hours."
+20043,SDW,7.91666666666667,h,"Sleep duration on workdays, in hours."
+20044,SJ,1.33333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20044,MSFsc,5.39285714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20044,MSF,5.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20044,MSW,4.41666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20044,SDF,9.16666666666667,h,"Sleep duration on free days, in hours."
+20044,SDW,8.16666666666667,h,"Sleep duration on workdays, in hours."
+20045,SJ,0.499999999999999,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20045,MSFsc,3.30952380952381,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20045,MSF,3.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20045,MSW,3.16666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20045,SDF,8.66666666666667,h,"Sleep duration on free days, in hours."
+20045,SDW,7.66666666666667,h,"Sleep duration on workdays, in hours."
+20046,SJ,0.583333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20046,MSFsc,4.51785714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20046,MSF,4.45833333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20046,MSW,3.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20046,SDF,7.58333333333333,h,"Sleep duration on free days, in hours."
+20046,SDW,7.75,h,"Sleep duration on workdays, in hours."
+20047,SJ,0.25,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20047,MSFsc,3.58928571428571,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20047,MSF,4.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20047,MSW,3.875,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20047,SDF,9.75,h,"Sleep duration on free days, in hours."
+20047,SDW,8.25,h,"Sleep duration on workdays, in hours."
+20048,SJ,0.791666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20048,MSFsc,4.82738095238095,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20048,MSF,5.33333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20048,MSW,4.54166666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20048,SDF,8.33333333333333,h,"Sleep duration on free days, in hours."
+20048,SDW,6.91666666666667,h,"Sleep duration on workdays, in hours."
+20049,SJ,3.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20049,MSFsc,6.03571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20049,MSF,6.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20049,MSW,3.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20049,SDF,10.5,h,"Sleep duration on free days, in hours."
+20049,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20050,SJ,1.83333333333333,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20050,MSFsc,6.33333333333333,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20050,MSF,5.5,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20050,MSW,3.66666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20050,SDF,5,h,"Sleep duration on free days, in hours."
+20050,SDW,7.33333333333333,h,"Sleep duration on workdays, in hours."
+20051,SJ,0.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20051,MSFsc,2.85714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20051,MSF,3,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20051,MSW,2.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20051,SDF,7,h,"Sleep duration on free days, in hours."
+20051,SDW,6.5,h,"Sleep duration on workdays, in hours."
+20052,SJ,0.916666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20052,MSFsc,3.28571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20052,MSF,3.33333333333333,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20052,MSW,2.41666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20052,SDF,8.33333333333333,h,"Sleep duration on free days, in hours."
+20052,SDW,8.16666666666667,h,"Sleep duration on workdays, in hours."
+20053,SJ,1.49166666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20053,MSFsc,5.46785714285714,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20053,MSF,5.11666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20053,MSW,3.625,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20053,SDF,6.76666666666667,h,"Sleep duration on free days, in hours."
+20053,SDW,7.75,h,"Sleep duration on workdays, in hours."
+20054,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20054,MSFsc,2.60714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20054,MSF,2.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20054,MSW,2.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20054,SDF,8.5,h,"Sleep duration on free days, in hours."
+20054,SDW,7.5,h,"Sleep duration on workdays, in hours."
+20055,SJ,2.25,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20055,MSFsc,5.07142857142857,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20055,MSF,5.25,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20055,MSW,3,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20055,SDF,8.5,h,"Sleep duration on free days, in hours."
+20055,SDW,8,h,"Sleep duration on workdays, in hours."
+20056,SJ,0.875,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20056,MSFsc,4.03571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20056,MSF,4.125,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20056,MSW,3.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20056,SDF,8.75,h,"Sleep duration on free days, in hours."
+20056,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20057,SJ,1.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20057,MSFsc,6.10714285714286,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20057,MSF,5.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20057,MSW,4.25,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20057,SDF,7.5,h,"Sleep duration on free days, in hours."
+20057,SDW,8.5,h,"Sleep duration on workdays, in hours."
+20058,SJ,0.5,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20058,MSFsc,2.66666666666667,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20058,MSF,2.66666666666667,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20058,MSW,2.16666666666667,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20058,SDF,8.66666666666667,h,"Sleep duration on free days, in hours."
+20058,SDW,8.66666666666667,h,"Sleep duration on workdays, in hours."
+20059,SJ,1.91666666666667,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20059,MSFsc,6.69047619047619,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20059,MSF,6.75,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20059,MSW,4.83333333333333,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20059,SDF,6.5,h,"Sleep duration on free days, in hours."
+20059,SDW,6.33333333333333,h,"Sleep duration on workdays, in hours."
+20060,SJ,1.75,h,"Signed difference between midsleep on free days and midsleep on workdays, in hours (MSF − MSW)."
+20060,MSFsc,5.78571428571429,h,"Midsleep on free days corrected for sleep debt, expressed as decimal hours after local midnight. MSFsc = MSF − 0.5 × (SDF − SDweek), where SDweek is mean sleep duration weighted by the reported numbers of workdays and free days. When those counts were unavailable, five workdays and two free days were assumed."
+20060,MSF,6.5,h,"Midsleep on free days, expressed as decimal hours after local midnight."
+20060,MSW,4.75,h,"Midsleep on workdays, expressed as decimal hours after local midnight."
+20060,SDF,7.5,h,"Sleep duration on free days, in hours."
+20060,SDW,5.5,h,"Sleep duration on workdays, in hours."
+10001,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10001,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10001,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10001,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10001,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10001,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10001,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10001,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10002,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10002,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10002,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10002,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10002,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10002,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10002,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10002,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10003,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10003,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10003,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10003,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10003,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10003,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10003,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10003,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10005,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10005,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10005,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10005,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10005,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10005,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10005,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10005,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10007,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10007,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10007,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10007,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10007,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10007,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10007,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10007,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10008,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10008,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10008,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10008,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10008,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10008,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10008,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10008,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10009,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10009,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10009,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10009,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10009,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10009,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10009,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10009,psqi_total,2,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10010,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10010,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10010,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10010,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10010,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10010,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10010,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10010,psqi_total,9,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10011,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10011,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10011,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10011,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10011,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10011,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10011,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10011,psqi_total,2,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10012,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10012,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10012,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10012,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10012,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10012,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10012,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10012,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10013,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10013,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10013,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10013,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10013,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10013,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10013,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10013,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10014,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10014,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10014,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10014,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10014,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10014,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10014,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10014,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10015,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10015,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10015,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10015,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10015,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10015,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10015,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10015,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10016,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10016,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10016,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10016,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10016,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10016,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10016,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10016,psqi_total,2,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10017,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10017,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10017,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10017,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10017,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10017,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10017,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10017,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10018,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10018,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10018,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10018,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10018,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10018,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10018,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10018,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10019,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10019,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10019,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10019,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10019,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10019,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10019,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10019,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10020,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10020,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10020,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10020,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10020,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10020,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10020,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10020,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10021,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10021,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10021,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10021,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10021,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10021,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10021,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10021,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10022,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10022,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10022,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10022,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10022,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10022,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10022,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10022,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10023,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10023,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10023,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10023,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10023,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10023,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10023,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10023,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10024,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10024,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10024,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10024,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10024,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10024,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10024,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10024,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10025,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10025,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10025,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10025,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10025,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10025,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10025,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10025,psqi_total,1,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10026,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10026,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10026,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10026,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10026,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10026,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10026,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10026,psqi_total,10,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10027,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10027,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10027,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10027,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10027,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10027,psqi6,2,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10027,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10027,psqi_total,9,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10028,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10028,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10028,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10028,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10028,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10028,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10028,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10028,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10029,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10029,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10029,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10029,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10029,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10029,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10029,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10029,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10030,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10030,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10030,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10030,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10030,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10030,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10030,psqi7,3,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10030,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10031,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10031,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10031,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10031,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10031,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10031,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10031,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10031,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10032,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10032,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10032,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10032,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10032,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10032,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10032,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10032,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10033,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10033,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10033,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10033,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10033,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10033,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10033,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10033,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10034,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10034,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10034,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10034,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10034,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10034,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10034,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10034,psqi_total,2,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10035,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10035,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10035,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10035,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10035,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10035,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10035,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10035,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10036,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10036,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10036,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10036,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10036,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10036,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10036,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10036,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10037,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10037,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10037,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10037,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10037,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10037,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10037,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10037,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10038,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10038,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10038,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10038,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10038,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10038,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10038,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10038,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10039,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10039,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10039,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10039,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10039,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10039,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10039,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10039,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10040,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10040,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10040,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10040,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10040,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10040,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10040,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10040,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10041,psqi1,0,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10041,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10041,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10041,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10041,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10041,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10041,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10041,psqi_total,1,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10042,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10042,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10042,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10042,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10042,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10042,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10042,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10042,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10043,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10043,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10043,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10043,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10043,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10043,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10043,psqi7,3,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10043,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10044,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10044,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10044,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10044,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10044,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10044,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10044,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10044,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10045,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10045,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10045,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10045,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10045,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10045,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10045,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10045,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10046,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10046,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10046,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10046,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10046,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10046,psqi6,2,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10046,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10046,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10047,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10047,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10047,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10047,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10047,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10047,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10047,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10047,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10048,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10048,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10048,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10048,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10048,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10048,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10048,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10048,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10049,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10049,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10049,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10049,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10049,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10049,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10049,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10049,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10050,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10050,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10050,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10050,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10050,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10050,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10050,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10050,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10051,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10051,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10051,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10051,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10051,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10051,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10051,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10051,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10052,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10052,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10052,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10052,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10052,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10052,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10052,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10052,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10053,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10053,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10053,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10053,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10053,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10053,psqi6,3,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10053,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10053,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10054,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10054,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10054,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10054,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10054,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10054,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10054,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10054,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10055,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10055,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10055,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10055,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10055,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10055,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10055,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10055,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10056,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10056,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10056,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10056,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10056,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10056,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10056,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10056,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10057,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10057,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10057,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10057,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10057,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10057,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10057,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10057,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10058,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10058,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10058,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10058,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10058,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10058,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10058,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10058,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10059,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10059,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10059,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10059,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10059,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10059,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10059,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10059,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10060,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10060,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10060,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10060,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10060,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10060,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10060,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10060,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+10061,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+10061,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+10061,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+10061,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+10061,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+10061,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+10061,psqi7,3,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+10061,psqi_total,11,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20001,psqi1,3,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20001,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20001,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20001,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20001,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20001,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20001,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20001,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20002,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20002,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20002,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20002,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20002,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20002,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20002,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20002,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20003,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20003,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20003,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20003,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20003,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20003,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20003,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20003,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20004,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20004,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20004,psqi3,2,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20004,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20004,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20004,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20004,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20004,psqi_total,9,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20005,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20005,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20005,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20005,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20005,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20005,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20005,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20005,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20006,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20006,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20006,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20006,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20006,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20006,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20006,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20006,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20007,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20007,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20007,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20007,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20007,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20007,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20007,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20007,psqi_total,11,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20008,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20008,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20008,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20008,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20008,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20008,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20008,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20008,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20009,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20009,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20009,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20009,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20009,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20009,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20009,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20009,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20010,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20010,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20010,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20010,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20010,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20010,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20010,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20010,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20011,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20011,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20011,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20011,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20011,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20011,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20011,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20011,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20012,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20012,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20012,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20012,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20012,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20012,psqi6,3,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20012,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20012,psqi_total,11,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20013,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20013,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20013,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20013,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20013,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20013,psqi6,2,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20013,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20013,psqi_total,9,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20014,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20014,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20014,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20014,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20014,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20014,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20014,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20014,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20015,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20015,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20015,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20015,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20015,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20015,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20015,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20015,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20016,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20016,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20016,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20016,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20016,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20016,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20016,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20016,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20017,psqi1,3,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20017,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20017,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20017,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20017,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20017,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20017,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20017,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20018,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20018,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20018,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20018,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20018,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20018,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20018,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20018,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20019,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20019,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20019,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20019,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20019,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20019,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20019,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20019,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20020,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20020,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20020,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20020,psqi4,3,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20020,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20020,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20020,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20020,psqi_total,11,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20021,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20021,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20021,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20021,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20021,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20021,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20021,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20021,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20022,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20022,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20022,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20022,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20022,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20022,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20022,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20022,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20023,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20023,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20023,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20023,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20023,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20023,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20023,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20023,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20024,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20024,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20024,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20024,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20024,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20024,psqi6,1,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20024,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20024,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20025,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20025,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20025,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20025,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20025,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20025,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20025,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20025,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20026,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20026,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20026,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20026,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20026,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20026,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20026,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20026,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20027,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20027,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20027,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20027,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20027,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20027,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20027,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20027,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20028,psqi1,3,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20028,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20028,psqi3,2,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20028,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20028,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20028,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20028,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20028,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20029,psqi1,3,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20029,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20029,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20029,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20029,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20029,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20029,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20029,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20030,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20030,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20030,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20030,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20030,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20030,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20030,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20030,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20031,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20031,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20031,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20031,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20031,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20031,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20031,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20031,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20032,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20032,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20032,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20032,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20032,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20032,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20032,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20032,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20033,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20033,psqi2,3,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20033,psqi3,2,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20033,psqi4,3,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20033,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20033,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20033,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20033,psqi_total,12,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20034,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20034,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20034,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20034,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20034,psqi5,0,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20034,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20034,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20034,psqi_total,3,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20035,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20035,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20035,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20035,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20035,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20035,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20035,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20035,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20036,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20036,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20036,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20036,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20036,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20036,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20036,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20036,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20037,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20037,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20037,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20037,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20037,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20037,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20037,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20037,psqi_total,4,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20038,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20038,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20038,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20038,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20038,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20038,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20038,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20038,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20039,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20039,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20039,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20039,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20039,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20039,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20039,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20039,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20040,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20040,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20040,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20040,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20040,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20040,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20040,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20040,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20041,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20041,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20041,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20041,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20041,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20041,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20041,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20041,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20042,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20042,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20042,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20042,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20042,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20042,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20042,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20042,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20043,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20043,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20043,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20043,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20043,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20043,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20043,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20043,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20044,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20044,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20044,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20044,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20044,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20044,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20044,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20044,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20045,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20045,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20045,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20045,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20045,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20045,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20045,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20045,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20046,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20046,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20046,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20046,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20046,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20046,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20046,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20046,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20047,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20047,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20047,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20047,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20047,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20047,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20047,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20047,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20048,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20048,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20048,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20048,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20048,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20048,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20048,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20048,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20049,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20049,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20049,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20049,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20049,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20049,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20049,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20049,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20050,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20050,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20050,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20050,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20050,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20050,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20050,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20050,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20051,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20051,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20051,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20051,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20051,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20051,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20051,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20051,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20052,psqi1,3,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20052,psqi2,0,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20052,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20052,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20052,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20052,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20052,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20052,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20053,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20053,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20053,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20053,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20053,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20053,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20053,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20053,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20054,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20054,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20054,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20054,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20054,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20054,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20054,psqi7,0,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20054,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20055,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20055,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20055,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20055,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20055,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20055,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20055,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20055,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20056,psqi1,3,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20056,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20056,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20056,psqi4,1,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20056,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20056,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20056,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20056,psqi_total,8,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20057,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20057,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20057,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20057,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20057,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20057,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20057,psqi7,1,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20057,psqi_total,5,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20058,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20058,psqi2,1,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20058,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20058,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20058,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20058,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20058,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20058,psqi_total,6,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20059,psqi1,2,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20059,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20059,psqi3,0,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20059,psqi4,0,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20059,psqi5,1,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20059,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20059,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20059,psqi_total,7,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."
+20060,psqi1,1,1,Pittsburgh Sleep Quality Index component 1 score for subjective sleep quality.
+20060,psqi2,2,1,Pittsburgh Sleep Quality Index component 2 score for sleep latency.
+20060,psqi3,1,1,Pittsburgh Sleep Quality Index component 3 score for sleep duration.
+20060,psqi4,2,1,Pittsburgh Sleep Quality Index component 4 score for habitual sleep efficiency.
+20060,psqi5,2,1,Pittsburgh Sleep Quality Index component 5 score for sleep disturbances.
+20060,psqi6,0,1,Pittsburgh Sleep Quality Index component 6 score for sleep medication use.
+20060,psqi7,2,1,Pittsburgh Sleep Quality Index component 7 score for daytime dysfunction.
+20060,psqi_total,10,1,"Pittsburgh Sleep Quality Index total score, calculated as the sum of the seven component scores."

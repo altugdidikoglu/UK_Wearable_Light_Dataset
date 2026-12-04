@@ -1,0 +1,8 @@
+Participant_id,Date,workday_yesterday,outdoors_yesterday,nap_yesterday,sleep_quality,sleep_duration,sleep_onset_latency,wake_datetime,bedtime_datetime,source_row_number
+10007,2022-04-26,yes,More than 4 hours,no,5,7.5,5,2022-04-26 08:00:00,2022-04-25 23:30:00,34
+10007,2022-04-27,yes,1 - 2 hours,no,4,8,5,2022-04-27 08:00:00,2022-04-26 23:55:00,35
+10007,2022-04-28,yes,1 - 2 hours,no,4,7,2,2022-04-28 08:00:00,2022-04-28 00:30:00,36
+10007,2022-04-29,yes,Less than 1 hour,no,3,6,5,2022-04-29 06:30:00,2022-04-29 00:20:00,37
+10007,2022-04-30,yes,1 - 2 hours,no,4,8.5,5,2022-04-30 09:40:00,2022-04-30 00:50:00,38
+10007,2022-05-01,no,2 - 4 hours,no,3,8.25,10,2022-05-01 09:00:00,2022-05-01 00:30:00,39
+10007,2022-05-02,no,More than 4 hours,no,2,7.5,5,2022-05-02 10:30:00,2022-05-02 00:45:00,40

@@ -1,0 +1,5 @@
+Participant_id,Date,workday_yesterday,outdoors_yesterday,nap_yesterday,sleep_quality,sleep_duration,sleep_onset_latency,wake_datetime,bedtime_datetime,source_row_number
+10027,2022-03-25,yes,1 - 2 hours,no,2,6,45,2022-03-25 10:00:00,2022-03-25 02:00:00,195
+10027,2022-03-26,yes,1 - 2 hours,no,3,8,45,2022-03-26 11:00:00,2022-03-26 01:00:00,196
+10027,2022-03-27,no,1 - 2 hours,no,2,6,30,2022-03-27 15:00:00,2022-03-27 07:00:00,197
+10027,2022-03-28,no,Less than 1 hour,yes,4,10,30,2022-03-28 10:00:00,2022-03-27 20:00:00,198

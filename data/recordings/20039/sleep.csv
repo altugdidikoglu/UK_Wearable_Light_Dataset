@@ -1,0 +1,9 @@
+Participant_id,Date,workday_yesterday,outdoors_yesterday,nap_yesterday,sleep_quality,sleep_duration,sleep_onset_latency,wake_datetime,bedtime_datetime,source_row_number
+20039,2023-06-29,no,Less than 1 hour,yes,4,6.05,30,2023-06-29 06:00:00,2023-06-28 23:00:00,802
+20039,2023-06-30,no,1 - 2 hours,yes,3,6.08333333333333,15,,2023-06-29 23:00:00,803
+20039,2023-07-01,yes,1 - 2 hours,no,2,8.08333333333333,5,2023-07-01 12:01:00,2023-06-30 22:30:00,804
+20039,2023-07-02,no,Less than 1 hour,no,1,7.2,20,,2023-07-01 22:30:00,805
+20039,2023-07-03,no,Less than 1 hour,no,4,6.16666666666667,15,2023-07-03 07:00:00,2023-07-02 22:00:00,806
+20039,2023-07-04,no,Less than 1 hour,yes,5,7.25,10,,2023-07-03 23:00:00,807
+20039,2023-07-05,no,Less than 1 hour,yes,3,7.1,5,,2023-07-04 23:06:00,808
+20039,2023-07-06,no,Less than 1 hour,no,3,8.25,15,,2023-07-05 22:30:00,809
