@@ -61,7 +61,7 @@
     },
     {
       "name": "mctq_source",
-      "path": "data/mctq.csv",
+      "path": "data/MCTQ.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
@@ -136,7 +136,7 @@
     },
     {
       "name": "psqi_source",
-      "path": "data/psqi.csv",
+      "path": "data/PSQI.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "mediatype": "text/csv",
