@@ -1,6 +1,6 @@
 {
-  "profile": "schemas/3.2.0/glc-dp-profile.json",
-  "schema_version": "3.2.0",
+  "profile": "schemas/4.0.0/glc-dp-profile.json",
+  "schema_version": "4.0.0",
   "name": "didikoglu-et-al-manchester-uk-wearable-light-dataset",
   "title": "Didikoglu et al. — Manchester, UK Wearable Light Dataset",
   "description": "Wearable light exposure, sleep diaries, subjective sleepiness, and screening and questionnaire data from 119 participants across two study phases in Manchester, UK.",
@@ -10,7 +10,7 @@
       "path": "data/study.json",
       "profile": "json-entity-resource.json",
       "mediatype": "application/json",
-      "jsonSchema": "schemas/3.2.0/study.schema.json"
+      "jsonSchema": "schemas/4.0.0/study.schema.json"
     },
     {
       "name": "participants",
@@ -23,7 +23,7 @@
           "delimiter": ","
         }
       },
-      "schema": "schemas/3.2.0/participants.schema.json"
+      "schema": "schemas/4.0.0/participants.schema.json"
     },
     {
       "name": "participant_characteristics",
@@ -36,28 +36,28 @@
           "delimiter": ","
         }
       },
-      "schema": "schemas/3.2.0/participant_characteristics.schema.json"
+      "schema": "schemas/4.0.0/participant_characteristics.schema.json"
     },
     {
       "name": "datasets",
       "path": "data/datasets.json",
       "profile": "json-entity-resource.json",
       "mediatype": "application/json",
-      "jsonSchema": "schemas/3.2.0/dataset.schema.json"
+      "jsonSchema": "schemas/4.0.0/dataset.schema.json"
     },
     {
       "name": "devices",
       "path": "data/devices.json",
       "profile": "json-entity-resource.json",
       "mediatype": "application/json",
-      "jsonSchema": "schemas/3.2.0/device.schema.json"
+      "jsonSchema": "schemas/4.0.0/device.schema.json"
     },
     {
       "name": "device_datasheets",
       "path": "data/device_datasheets.json",
       "profile": "json-entity-resource.json",
       "mediatype": "application/json",
-      "jsonSchema": "schemas/3.2.0/device_datasheet.schema.json"
+      "jsonSchema": "schemas/4.0.0/device_datasheet.schema.json"
     },
     {
       "name": "mctq_source",

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://raw.githubusercontent.com/GlobalLightCommons/glc-framework/main/validator/schemas/3.2.0/dataset.schema.json",
-  "version": "3.2.0",
+  "$id": "https://raw.githubusercontent.com/GlobalLightCommons/glc-framework/main/validator/schemas/4.0.0/dataset.schema.json",
+  "version": "4.0.0",
   "title": "Dataset Schema",
   "type": "object",
   "additionalProperties": false,
@@ -10,7 +10,7 @@
       "type": "string",
       "description": "Version of the metadata schema used by this dataset",
       "examples": [
-        "3.2.0"
+        "4.0.0"
       ]
     },
     "dataset_internal_id": {
@@ -56,14 +56,6 @@
           "dataset_crossref_study_id": "EXAMPLE_STUDY_001",
           "dataset_crossref_participant_id": "EXAMPLE_P001"
         }
-      ]
-    },
-    "dataset_timezone": {
-      "type": "string",
-      "format": "iana-timezone",
-      "description": "IANA time zone name for data collection, such as Europe/Berlin",
-      "examples": [
-        "Europe/Berlin"
       ]
     },
     "dataset_location": {
@@ -420,7 +412,7 @@
           "dataset_file_description": {
             "type": "string",
             "minLength": 1,
-            "description": "Concise human-readable description of the file group’s contents, scope, and intended interpretation. Use when important information is not represented by the structured file-group metadata. Explain recording session timing here, or in study_short_description when applicable across the study.",
+            "description": "Concise human-readable description of the file group\u2019s contents, scope, and intended interpretation. Use when important information is not represented by the structured file-group metadata. Explain recording session timing here, or in study_short_description when applicable across the study.",
             "examples": [
               "Thirty-second light and activity measurements."
             ]
@@ -466,14 +458,6 @@
               ]
             ]
           },
-          "dataset_file_timezone": {
-            "type": "string",
-            "format": "iana-timezone",
-            "description": "IANA time zone name for the data files, such as Europe/Berlin",
-            "examples": [
-              "Europe/Berlin"
-            ]
-          },
           "dataset_file_datetime": {
             "type": "object",
             "description": "Datetime metadata that applies to every file in this file group",
@@ -514,19 +498,24 @@
                   "time"
                 ]
               },
-              "dataset_file_datetime_timeformat": {
+              "dataset_file_datetime_type": {
+                "type": "string",
+                "enum": [
+                  "date",
+                  "datetime"
+                ],
+                "description": "Type of the fixed collection value; only for source collection."
+              },
+              "dataset_file_datetime_timezone": {
                 "type": "string",
                 "minLength": 1,
-                "description": "Format of the separate time column when present. Omit when no separate time column is used.",
-                "examples": [
-                  "HH:mm:ss"
-                ]
+                "format": "iana-timezone",
+                "description": "IANA timezone for the fixed collection datetime, required even with an embedded offset."
               }
             },
             "required": [
               "dataset_file_datetime_source",
-              "dataset_file_datetime_date",
-              "dataset_file_datetime_dateformat"
+              "dataset_file_datetime_date"
             ],
             "allOf": [
               {
@@ -534,63 +523,86 @@
                   "properties": {
                     "dataset_file_datetime_source": {
                       "const": "column"
-                    },
-                    "dataset_file_datetime_time": {
-                      "type": "string",
-                      "minLength": 1
-                    }
-                  },
-                  "required": [
-                    "dataset_file_datetime_source",
-                    "dataset_file_datetime_time"
-                  ]
-                },
-                "then": {
-                  "required": [
-                    "dataset_file_datetime_timeformat"
-                  ],
-                  "properties": {
-                    "dataset_file_datetime_timeformat": {
-                      "type": "string",
-                      "minLength": 1
                     }
                   }
-                }
-              },
-              {
-                "if": {
-                  "properties": {
-                    "dataset_file_datetime_source": {
-                      "const": "collection"
-                    }
-                  },
-                  "required": [
-                    "dataset_file_datetime_source"
-                  ]
                 },
                 "then": {
                   "not": {
                     "anyOf": [
                       {
                         "required": [
-                          "dataset_file_datetime_time"
+                          "dataset_file_datetime_dateformat"
                         ]
                       },
                       {
                         "required": [
-                          "dataset_file_datetime_timeformat"
+                          "dataset_file_datetime_type"
+                        ]
+                      },
+                      {
+                        "required": [
+                          "dataset_file_datetime_timezone"
                         ]
                       }
                     ]
                   }
+                },
+                "else": {
+                  "required": [
+                    "dataset_file_datetime_dateformat",
+                    "dataset_file_datetime_type"
+                  ],
+                  "allOf": [
+                    {
+                      "not": {
+                        "anyOf": [
+                          {
+                            "required": [
+                              "dataset_file_datetime_time"
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "dataset_file_datetime_type": {
+                            "const": "datetime"
+                          }
+                        }
+                      },
+                      "then": {
+                        "required": [
+                          "dataset_file_datetime_timezone"
+                        ]
+                      },
+                      "else": {
+                        "not": {
+                          "anyOf": [
+                            {
+                              "required": [
+                                "dataset_file_datetime_timezone"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
                 }
               }
             ],
             "examples": [
               {
                 "dataset_file_datetime_source": "column",
-                "dataset_file_datetime_date": "timestamp",
-                "dataset_file_datetime_dateformat": "YYYY-MM-DD HH:mm:ss"
+                "dataset_file_datetime_date": "timestamp"
+              },
+              {
+                "dataset_file_datetime_source": "collection",
+                "dataset_file_datetime_date": "2026-12-01",
+                "dataset_file_datetime_dateformat": "YYYY-MM-DD",
+                "dataset_file_datetime_type": "date"
               }
             ]
           },
@@ -713,13 +725,13 @@
                   "minLength": 1,
                   "description": "Optional full description, questionnaire prompt, or interpretation of the variable. Keep the label concise and use this field for complete source wording and instructions.",
                   "examples": [
-                    "Photopic illuminance measured at the participant’s wrist."
+                    "Photopic illuminance measured at the participant\u2019s wrist."
                   ]
                 },
                 "dataset_file_variables_units": {
                   "type": "string",
                   "minLength": 1,
-                  "description": "UCUM unit code or a precise custom unit. Required for numeric and integer variables and omitted for string, boolean, and factor variables. Do not use placeholders such as N/A or Unknown.",
+                  "description": "UCUM unit code or a precise custom unit. Required for numeric and integer variables and omitted for string, boolean, factor, and temporal variables. Do not use placeholders such as N/A or Unknown.",
                   "not": {
                     "enum": [
                       "N/A",
@@ -747,9 +759,12 @@
                     "boolean",
                     "numeric",
                     "integer",
-                    "factor"
+                    "factor",
+                    "datetime",
+                    "date",
+                    "time"
                   ],
-                  "description": "Expected value type for non-empty cells in this variable column. Boolean values may be encoded as true/false or 0/1. Select factor only for categorical variables with a finite set of defined levels, such as 0 = No and 1 = Yes. A numerical factor, coefficient, ratio, proportion, percentage, score, count, or other quantitatively meaningful value must instead be declared numeric or integer.",
+                  "description": "Expected value type for non-empty cells in this variable column. Boolean values may be encoded as true/false or 0/1. Select factor only for categorical variables with a finite set of defined levels, such as 0 = No and 1 = Yes. A numerical factor, coefficient, ratio, proportion, percentage, score, count, or other quantitatively meaningful value must instead be declared numeric or integer. Temporal types use explicit formats and applicable IANA timezones. Datetime is language-neutral; readers may convert to POSIXct in R.",
                   "x-glc-validation": [
                     "Every non-empty value in the corresponding data column must match the declared type; empty values are reported as warnings."
                   ],
@@ -787,7 +802,7 @@
                         "type": "string",
                         "description": "Optional additional explanation of the factor level",
                         "examples": [
-                          "Participant selected “Yes”."
+                          "Participant selected \u201cYes\u201d."
                         ]
                       }
                     },
@@ -864,6 +879,26 @@
                       "variable_term": "illuminance"
                     }
                   ]
+                },
+                "dataset_file_variables_format": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Format for date, time or datetime values, e.g. YYYY-MM-DD HH:mm:ss. Use %z for embedded numeric UTC offsets."
+                },
+                "dataset_file_variables_timezone": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "IANA timezone for the whole column, including UTC. Required for datetimes and paired times even with offsets.",
+                  "format": "iana-timezone"
+                },
+                "dataset_file_variables_date_column": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Exact name of a date variable in this file group, paired with this time in the same row."
+                },
+                "dataset_file_variables_time_standalone": {
+                  "type": "boolean",
+                  "description": "True for a standalone clock time; false requires an explicit date_column reference."
                 }
               },
               "required": [
@@ -923,6 +958,163 @@
                       ]
                     }
                   }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "dataset_file_variables_type": {
+                        "enum": [
+                          "date",
+                          "datetime",
+                          "time"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "dataset_file_variables_type"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "dataset_file_variables_format"
+                    ]
+                  },
+                  "else": {
+                    "not": {
+                      "anyOf": [
+                        {
+                          "required": [
+                            "dataset_file_variables_format"
+                          ]
+                        },
+                        {
+                          "required": [
+                            "dataset_file_variables_timezone"
+                          ]
+                        },
+                        {
+                          "required": [
+                            "dataset_file_variables_time_standalone"
+                          ]
+                        },
+                        {
+                          "required": [
+                            "dataset_file_variables_date_column"
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "dataset_file_variables_type": {
+                        "enum": [
+                          "datetime"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "dataset_file_variables_type"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "dataset_file_variables_timezone"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "dataset_file_variables_type": {
+                        "enum": [
+                          "date"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "dataset_file_variables_type"
+                    ]
+                  },
+                  "then": {
+                    "not": {
+                      "anyOf": [
+                        {
+                          "required": [
+                            "dataset_file_variables_timezone"
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "dataset_file_variables_type": {
+                        "enum": [
+                          "time"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "dataset_file_variables_type"
+                    ]
+                  },
+                  "then": {
+                    "required": [
+                      "dataset_file_variables_time_standalone"
+                    ],
+                    "allOf": [
+                      {
+                        "if": {
+                          "properties": {
+                            "dataset_file_variables_time_standalone": {
+                              "const": false
+                            }
+                          },
+                          "required": [
+                            "dataset_file_variables_time_standalone"
+                          ]
+                        },
+                        "then": {
+                          "required": [
+                            "dataset_file_variables_date_column",
+                            "dataset_file_variables_timezone"
+                          ]
+                        },
+                        "else": {
+                          "not": {
+                            "anyOf": [
+                              {
+                                "required": [
+                                  "dataset_file_variables_date_column"
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "else": {
+                    "not": {
+                      "anyOf": [
+                        {
+                          "required": [
+                            "dataset_file_variables_time_standalone"
+                          ]
+                        },
+                        {
+                          "required": [
+                            "dataset_file_variables_date_column"
+                          ]
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             },
@@ -964,7 +1156,6 @@
           "dataset_file_names",
           "dataset_file_format",
           "dataset_file_encoding",
-          "dataset_file_timezone",
           "dataset_file_datetime",
           "dataset_file_role",
           "dataset_file_data_state",
@@ -1420,12 +1611,21 @@
   "allOf": [
     {
       "if": {
-        "required": ["dataset_file"],
+        "required": [
+          "dataset_file"
+        ],
         "properties": {
-          "dataset_file": {"type": "array", "minItems": 1}
+          "dataset_file": {
+            "type": "array",
+            "minItems": 1
+          }
         }
       },
-      "then": {"required": ["dataset_variable_terms"]}
+      "then": {
+        "required": [
+          "dataset_variable_terms"
+        ]
+      }
     },
     {
       "if": {
@@ -1514,7 +1714,6 @@
     "dataset_internal_id",
     "dataset_participant_associated",
     "dataset_crossref",
-    "dataset_timezone",
     "dataset_location"
   ],
   "$comment": "Missing-value convention: Optional properties with no value must be omitted rather than represented as null, an empty string, or an empty array. Exception: dataset_file may be an empty array, equivalent to omitting the recording list.",

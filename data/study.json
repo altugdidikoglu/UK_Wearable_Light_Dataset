@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.2.0",
+  "schema_version": "4.0.0",
   "study_internal_id": "UK_WEARABLE_LIGHT_V2",
   "study_title": "Didikoglu et al. — Manchester, UK Wearable Light Dataset",
   "study_short_description": "Wearable light exposure, sleep diaries, subjective sleepiness, and screening and questionnaire data from 119 participants across two study phases in Manchester, UK.",

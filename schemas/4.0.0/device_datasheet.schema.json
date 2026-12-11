@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://raw.githubusercontent.com/GlobalLightCommons/glc-framework/main/validator/schemas/3.2.0/device_datasheet.schema.json",
-  "version": "3.2.0",
+  "$id": "https://raw.githubusercontent.com/GlobalLightCommons/glc-framework/main/validator/schemas/4.0.0/device_datasheet.schema.json",
+  "version": "4.0.0",
   "title": "Generalized Device/Sensor Datasheet Schema",
   "description": "Generalized metadata schema for device and sensor datasheets.",
   "type": "object",
@@ -11,7 +11,7 @@
       "type": "string",
       "description": "Version of the metadata schema used by this datasheet record",
       "examples": [
-        "3.2.0"
+        "4.0.0"
       ]
     },
     "datasheet_id": {
@@ -375,7 +375,7 @@
   "$comment": "Missing-value convention: Optional properties with no value must be omitted rather than represented as null, an empty string, or an empty array.",
   "examples": [
     {
-      "schema_version": "3.2.0",
+      "schema_version": "4.0.0",
       "datasheet_id": "lumitech-lt100-v1.0",
       "datasheet_version": "1.0",
       "datasheet_manufacturer": "Lumitech",
@@ -408,7 +408,7 @@
       ]
     },
     {
-      "schema_version": "3.2.0",
+      "schema_version": "4.0.0",
       "datasheet_id": "actlumus-accelerometer-v1.0",
       "datasheet_version": "1.0",
       "datasheet_manufacturer": "ExampleCorp",
